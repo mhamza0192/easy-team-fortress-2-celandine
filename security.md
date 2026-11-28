@@ -193,7 +193,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Team Fortress 2 · Updated 2026-11-27 · Shared under the MIT License*
+*Team Fortress 2 · Updated 2026-11-28 · Shared under the MIT License*
 
 
-*Last updated: 2026-11-27*
+*Last updated: 2026-11-28*
