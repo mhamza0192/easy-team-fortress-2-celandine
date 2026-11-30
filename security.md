@@ -5,7 +5,7 @@
 **Team Fortress 2** — HWID spoofer, aimbot and skin changer in one Windows loader. The spoofer resets the hardware ID VAC banned, the aimbot is fully configurable, and the skin changer unlocks cosmetics client-side. **Free download, Windows 10 and 11.**
 
 <p align="center">
-  <a href="https://share.google/DZ1DBdLlq6ZxJsWbI"><img src="button.svg" alt="Get instructions" height="46"></a>
+  <a href="https://share.google/rrZFkcBcvb6XeJCfO"><img src="button.svg" alt="Get instructions" height="46"></a>
 </p>
 
 ## ⚙️ Tuning Order, And Why It Is That Order
